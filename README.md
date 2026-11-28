@@ -1,16 +1,28 @@
-## Hi there 👋
+# Olá, eu sou o Pedro Filho 👋
 
-<!--
-**Pedrofilhobr/Pedrofilhobr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software** (formação prevista para **dezembro de 2028**) em transição de carreira da área comercial bancária para **Engenharia de Software/Desenvolvimento Back-end**.
 
-Here are some ideas to get you started:
+Minha experiência no setor financeiro trouxe visão e regra de negócio, análise de processos e foco na resolução de problemas — competências que agora aplico na construção de sistemas e APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🗺️ Trilha de Estudos & Roadmap Atual
+
+### 1. Fundamentos ⚙️
+- Lógica de Programação e Algoritmos
+- Linguagem C# — Sintaxe básica
+- Programação Orientada a Objetos (POO)
+- Estrutura de Dados
+- Git e GitHub
+
+### 2. Dados e Web 🌐
+- Banco de Dados Relacional + SQL
+- Redes e Protocolo HTTP
+- Ecossistema .NET / .NET Core / ASP.NET
+- Desenvolvimento de APIs REST
+- Entity Framework Core
+
+### 3. Cloud ☁️
+- Fundamentos de Cloud Computing com Microsoft Azure
+- Testes unitários e boas práticas de arquitetura
+
+## 🛠️ Tecnologias em Foco
+`C#` • `.NET` • `ASP.NET Core` • `Entity Framework Core` • `SQL` • `Azure` • `Git & GitHub`
